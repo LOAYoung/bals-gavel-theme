@@ -1,0 +1,113 @@
+/*
+ * Bay Area Legal Services - Gavel workflow theme
+ * Colors taken from the BALS logo:
+ *   Navy blue  #0067A7  (primary: buttons, links, headings)
+ *   Teal       #00ABA3  (accents, success, progress)
+ *   Sky blue   #58CBEB  (highlights, focus rings)
+ * Load this AFTER Gavel's default stylesheet (Settings > General >
+ * "Change Style with Custom CSS" > CSS Link Url).
+ */
+
+:root {
+  --primary: #0067A7;
+  --primary-hover: #004F80;
+  --primary-light: #EAF5FB;
+  --primary-shadow: #CDE9F7;
+  --secondary: #00ABA3;
+  --info: #0067A7;
+  --success: #00ABA3;
+  --cyan: #58CBEB;
+  --green: #00ABA3;
+  --text-base-color: #1F2A36;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-check:checked + .btn-primary {
+  background-color: #0067A7 !important;
+  border-color: #0067A7 !important;
+  color: #fff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #004F80 !important;
+  border-color: #004F80 !important;
+}
+.btn-secondary,
+.btn-outline-primary:hover {
+  background-color: #00ABA3 !important;
+  border-color: #00ABA3 !important;
+  color: #fff !important;
+}
+.btn-outline-primary {
+  color: #0067A7 !important;
+  border-color: #0067A7 !important;
+}
+
+/* Links */
+a,
+a:visited {
+  color: #0067A7;
+}
+a:hover,
+a:focus {
+  color: #004F80;
+}
+
+/* Headings and question titles */
+h1, h2, h3,
+.da-page-header h1,
+.question-title {
+  color: #0067A7;
+}
+
+/* Top bar */
+.navbar,
+.danavbar,
+#danavbar {
+  border-bottom: 4px solid #00ABA3;
+}
+
+/* Progress bar */
+.progress-bar {
+  background-color: #00ABA3 !important;
+}
+
+/* Form focus states */
+.form-control:focus,
+.form-select:focus,
+.custom-select:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #58CBEB !important;
+  box-shadow: 0 0 0 0.2rem rgba(88, 203, 235, 0.35) !important;
+}
+
+/* Radio buttons, checkboxes and selected choices */
+.custom-control-input:checked ~ .custom-control-label::before,
+.form-check-input:checked {
+  background-color: #0067A7 !important;
+  border-color: #0067A7 !important;
+}
+.btn-light.active,
+.labelauty:checked + label,
+.dafieldpart .active {
+  background-color: #EAF5FB !important;
+  border-color: #0067A7 !important;
+  color: #0067A7 !important;
+}
+
+/* Alerts and review page notes */
+.alert-info,
+.alert-primary {
+  background-color: #EAF5FB;
+  border-color: #58CBEB;
+  color: #004F80;
+}
+.alert-success {
+  background-color: #E5F7F6;
+  border-color: #00ABA3;
+  color: #00645F;
+}
